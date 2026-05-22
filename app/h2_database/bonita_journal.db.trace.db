@@ -1,0 +1,8 @@
+2026-05-22 10:03:02 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SEQUENCE" non trouvée
+Table "SEQUENCE" not found; SQL statement:
+select count(*) from sequence [42102-200]
+2026-05-22 10:03:03 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "SEQUENCE" non trouvée
+Table "SEQUENCE" not found; SQL statement:
+select count(*) from sequence [42102-200]
